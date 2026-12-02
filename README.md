@@ -75,4 +75,5 @@ Contributions, ideas, and bug reports are welcome! Feel free to open an issue or
 
 <p align="center">Made with 💜 for the Psytrance Community.</p>
 
+---
 `[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
