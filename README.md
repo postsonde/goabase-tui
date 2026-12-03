@@ -43,9 +43,9 @@ A fast, lightweight terminal user interface (TUI) for browsing ongoing and upcom
 
 ## 🚀 Installation & Usage
 
-Install globally with [`pipx`](https://pypa.io) (requires Python 3.10+):
+ [`pipx`](https://pypa.io) (requires Python 3.10+):
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
-![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/goabase-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/goabase-tui/)
+![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/goabase-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/goabase-tui/) Install globally with
 ```bash
 pipx install goabase-tui
 ```
