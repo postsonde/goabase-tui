@@ -1,15 +1,12 @@
 # 🌀 🪩 **goabase-tui**
 > **⚡ RAW INTERFACE // postsonde·**<br>
 > A fast, lightweight terminal user interface (TUI) for browsing ongoing and upcoming Goa & Psytrance parties from the [Goabase](https://goabase.net) API — built with [Textual](https://textualize.io) and styled with the **Dracula** theme.
+> 🎛️ Line-up & Event Details View (`Enter`)
 
 <p align="center">
   <img src="screenshot.gif" alt="Goabase Terminal Suite Demo" width="85%" />
 </p>
 
-### 🎛️ Line-up & Event Details View (`Enter`)
-
-
----
 
 ## ✨ Features
 
@@ -53,11 +50,17 @@ pipx install goabase-tui
 
 Run from anywhere in your terminal:
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 goabase-tui
 ```
 
 To update later:
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
 ```bash
 pipx upgrade goabase-tui
